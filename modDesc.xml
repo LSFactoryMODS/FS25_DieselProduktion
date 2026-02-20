@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="98">
+    <author>LSFactoryMODS</author>
+    <version>1.0.0.1</version>
+    <title>
+		<en>Diesel Production</en>
+		<de>Dieselproduktion</de>
+		<fr>Production De Diesel</fr>
+	</title>
+<description>
+<en><![CDATA[With the diesel production facility, you can produce high-quality diesel for your farm using natural resources such as water, canola, sunflowers, and soybeans.
+The facility processes these raw materials efficiently, ensuring you never run out of fuel – ideal for a modern farming operation.
+
+Features:
+
+Diesel Production: Uses water, canola, sunflowers, and soybeans as input materials.
+Efficient Processing: Converts various raw materials into diesel to maintain flexibility.
+Cost Savings: Produce your own fuel and reduce expenses.
+Realistic Gameplay: A perfect addition for sustainable farming.
+Diesel Production Info:
+
+Construction Cost: $102,000
+Maintenance per Day: $120
+Required Inputs: Sunflowers, canola, and soybeans
+Output: Diesel
+Capacity per Input: 100,000 L
+Diesel Capacity: 300,000 L
+Cycles per Month: 48
+Cost per Month: $120
+Recipe: 1,000 L Water + 1,000 L Canola/Sunflowers/Soybeans = 750 L Diesel
+
+Changelog: 1.0.1.0
+- Water trigger now working correctly.
+]]></en>
+<de><![CDATA[Mit der Dieselproduktion kannst du aus natürlichen Ressourcen wie Wasser, Raps, Sonnenblumen und Sojabohnen hochwertigen Diesel für deinen Hof herstellen. 
+Die Anlage verarbeitet die Rohstoffe effizient und sorgt dafür, dass dir nie der Treibstoff ausgeht – ideal für einen modernen landwirtschaftlichen Betrieb.
+
+Funktionen:
+
+Dieselherstellung: Nutzt Wasser, Raps, Sonnenblumen und Sojabohnen als Eingangsmaterialien.
+Effiziente Produktion: Verarbeite verschiedene Rohstoffe zu Diesel, um vielseitig zu bleiben.
+Kostenersparnis: Produziere deinen eigenen Treibstoff und reduziere Ausgaben.
+Realistisches Gameplay: Perfekte Ergänzung für nachhaltige Landwirtschaft.
+
+
+Infos Dieselproduktion:
+
+Baukosten: 102.000€
+Unterhalt pro Tag: 120€
+Benötigte Früchte: Sonnenblumen, Raps und Sojabohnen
+Ausgang: Diesel 
+Kapazität pro Frucht: 100.000L
+Kapazität Diesel: 300.000L
+Zyklen pro Monat: 48
+Kosten pro Monat: 120€
+
+Rezept: 1000l Wasser + 1000l Raps/Sonnenblumen/Sojabohnen = 750l Diesel
+
+Changelog: 1.0.1.0
+- Wasser-Trigger funktioniert jetzt wieder korrekt.
+]]></de>
+<fr><![CDATA[Avec l'usine de production de diesel, vous pouvez produire du diesel de haute qualité pour votre exploitation agricole en utilisant des ressources naturelles telles que l'eau, le colza, les tournesols et le soja.
+L'installation transforme efficacement ces matières premières, vous assurant de ne jamais manquer de carburant – idéale pour une exploitation agricole moderne.
+
+Caractéristiques :
+
+Production de diesel : Utilise de l'eau, du colza, des tournesols et du soja comme matières premières.
+Traitement efficace : Transforme diverses matières premières en diesel pour plus de flexibilité.
+Économies : Produisez votre propre carburant et réduisez vos dépenses.
+Gameplay réaliste : Un ajout parfait pour une agriculture durable.
+Informations sur la production de diesel :
+
+Coût de construction : 102 000 €
+Entretien par jour : 120 €
+Matières premières nécessaires : Tournesols, colza et soja
+Produit final : Diesel
+Capacité par matière première : 100 000 L
+Capacité de diesel : 300 000 L
+Cycles par mois : 48
+Coût par mois : 120 €
+Recette : 1 000 L d'eau + 1 000 L de colza/tournesols/soja = 750 L de diesel
+
+Changelog: 1.0.1.0
+- Le déclencheur d'eau fonctionne maintenant correctement.
+]]></fr>
+</description>
+    <iconFilename>icon_DieselProduction.png</iconFilename>
+    <multiplayer supported="true"/>
+	<storeItems>
+		<storeItem xmlFilename="DieselProduction.xml" />
+    </storeItems>
+  <l10n>
+    <text name="shopItem_DP">
+        <en>Diesel Production</en>
+        <de>Diesel Produktion</de>
+        <fr>Stockage de balles</fr>
+    </text>
+    <text name="function_DP">
+        <en>In this production, you can produce Lime from Stones.</en>
+        <de>In dieser Produktion können sie aus Steinen kalk herstellen.</de>
+        <fr>Dans cette production, vous pouvez fabriquer des copeaux de bois à partir de rondins.</fr>
+    </text>
+    <text name="dieselsoybean">
+        <en>Soybean Diesel</en>
+        <de>Sojabohnen Diesel</de>
+        <fr>Soja Diesel</fr>
+    </text>
+    <text name="dieselsunflower">
+        <en>Sunflower Diesel</en>
+        <de>Sonnenblumen Diesel</de>
+        <fr>Tournesol Diesel</fr>
+    </text>
+    <text name="dieselcanola">
+        <en>Canola Diesel</en>
+        <de>Raps Diesel</de>
+        <fr>Colza Diesel</fr>
+    </text>
+
+</l10n>
+</modDesc>

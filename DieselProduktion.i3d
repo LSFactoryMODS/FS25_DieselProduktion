@@ -1,0 +1,607 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="DieselProduktion.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.4"/>
+  </Asset>
+
+  <Files>
+    <File fileId="78" filename="$data/maps/mapAS/textures/props/cablesElectricity/cablesElectricity_diffuse.png"/>
+    <File fileId="79" filename="$data/maps/mapAS/textures/props/cablesElectricity/cablesElectricity_normal.dds"/>
+    <File fileId="80" filename="$data/maps/mapAS/textures/props/cablesElectricity/cablesElectricity_specular.png"/>
+    <File fileId="36" filename="$data/maps/mapAS/textures/props/doorFakeSet/doorFakeSet_diffuse.png"/>
+    <File fileId="37" filename="$data/maps/mapAS/textures/props/doorFakeSet/doorFakeSet_normal.png"/>
+    <File fileId="38" filename="$data/maps/mapAS/textures/props/doorFakeSet/doorFakeSet_specular.png"/>
+    <File fileId="63" filename="$data/maps/mapAS/textures/props/shopFrontAdSet_diffuse.png"/>
+    <File fileId="64" filename="$data/maps/mapAS/textures/props/shopFrontAdSet_normal.png"/>
+    <File fileId="65" filename="$data/maps/mapAS/textures/props/shopFrontAdSet_specular.png"/>
+    <File fileId="62" filename="$data/maps/mapEU/textures/props/electricityBoxesDecals_diffuse.png"/>
+    <File fileId="59" filename="$data/maps/mapEU/textures/props/electricityBoxes_diffuse.png"/>
+    <File fileId="60" filename="$data/maps/mapEU/textures/props/electricityBoxes_normal.png"/>
+    <File fileId="61" filename="$data/maps/mapEU/textures/props/electricityBoxes_specular.png"/>
+    <File fileId="81" filename="$data/maps/mapEU/textures/props/groundDivider05_diffuse.png"/>
+    <File fileId="82" filename="$data/maps/mapEU/textures/props/groundDivider05_normal.png"/>
+    <File fileId="83" filename="$data/maps/mapEU/textures/props/groundDivider05_specular.png"/>
+    <File fileId="58" filename="$data/maps/mapEU/textures/props/industrialBuildingAttachmentsVentArray.png"/>
+    <File fileId="54" filename="$data/maps/mapEU/textures/props/industrialBuildingAttachments_diffuse.png"/>
+    <File fileId="55" filename="$data/maps/mapEU/textures/props/industrialBuildingAttachments_normal.png"/>
+    <File fileId="56" filename="$data/maps/mapEU/textures/props/industrialBuildingAttachments_specular.png"/>
+    <File fileId="40" filename="$data/maps/mapEU/textures/props/roofVents_diffuse.png"/>
+    <File fileId="41" filename="$data/maps/mapEU/textures/props/roofVents_normal.png"/>
+    <File fileId="42" filename="$data/maps/mapEU/textures/props/roofVents_specular.png"/>
+    <File fileId="68" filename="$data/maps/mapEU/textures/windowsGlass_diffuse.png"/>
+    <File fileId="69" filename="$data/maps/mapEU/textures/windowsGlass_normal.png"/>
+    <File fileId="70" filename="$data/maps/mapEU/textures/windowsGlass_specular.png"/>
+    <File fileId="13" filename="$data/maps/textures/shared/industrialWindows_diffuse.dds"/>
+    <File fileId="14" filename="$data/maps/textures/shared/industrialWindows_normal.dds"/>
+    <File fileId="15" filename="$data/maps/textures/shared/industrialWindows_specular.dds"/>
+    <File fileId="75" filename="$data/maps/textures/shared/props/advertisingFlagSetDecal_normal.png"/>
+    <File fileId="76" filename="$data/maps/textures/shared/props/advertisingFlagSetDecal_specular.png"/>
+    <File fileId="71" filename="$data/maps/textures/shared/props/advertisingFlagSet_diffuse.png"/>
+    <File fileId="72" filename="$data/maps/textures/shared/props/advertisingFlagSet_normal.png"/>
+    <File fileId="73" filename="$data/maps/textures/shared/props/advertisingFlagSet_specular.png"/>
+    <File fileId="49" filename="$data/maps/textures/shared/props/industrialProps/industrialPropsPipes_diffuse.png"/>
+    <File fileId="46" filename="$data/maps/textures/shared/props/industrialProps/industrialProps_diffuse.png"/>
+    <File fileId="47" filename="$data/placeables/mapEU/potatoProcessingPlant/potatoProcessingPlantContainers_normal.png"/>
+    <File fileId="48" filename="$data/placeables/mapEU/potatoProcessingPlant/potatoProcessingPlantContainers_specular.png"/>
+    <File fileId="43" filename="$data/placeables/mapEU/potatoProcessingPlant/potatoProcessingPlantDetails_diffuse.png"/>
+    <File fileId="44" filename="$data/placeables/mapEU/potatoProcessingPlant/potatoProcessingPlantDetails_normal.png"/>
+    <File fileId="45" filename="$data/placeables/mapEU/potatoProcessingPlant/potatoProcessingPlantDetails_specular.png"/>
+    <File fileId="50" filename="$data/placeables/mapEU/potatoProcessingPlant/potatoProcessingPlantPipes_normal.png"/>
+    <File fileId="51" filename="$data/placeables/mapEU/potatoProcessingPlant/potatoProcessingPlantPipes_specular.png"/>
+    <File fileId="26" filename="$data/placeables/pesslInstruments/imetosIMT300/imetosIMT300Decals_diffuse.png"/>
+    <File fileId="23" filename="$data/placeables/pesslInstruments/imetosIMT300/imetosIMT300_diffuse.png"/>
+    <File fileId="24" filename="$data/placeables/pesslInstruments/imetosIMT300/imetosIMT300_normal.png"/>
+    <File fileId="25" filename="$data/placeables/pesslInstruments/imetosIMT300/imetosIMT300_specular.png"/>
+    <File fileId="4" filename="$data/shaders/buildingShader.xml"/>
+    <File fileId="77" filename="$data/shaders/flagShader.xml"/>
+    <File fileId="52" filename="$data/shaders/glowShader.xml"/>
+    <File fileId="39" filename="$data/shaders/placeableShader.xml"/>
+    <File fileId="29" filename="$data/shaders/vehicleShader.xml"/>
+    <File fileId="57" filename="$data/shaders/vtxVentShader.xml"/>
+    <File fileId="27" filename="$data/shared/default_normal.png"/>
+    <File fileId="28" filename="$data/shared/default_specular.png"/>
+    <File fileId="18" filename="Textures/Boden-Erde-Steine.dds"/>
+    <File fileId="19" filename="Textures/Boden-Erde-Steine_normal.dds"/>
+    <File fileId="20" filename="Textures/Boden-Erde-Steine_specular.dds"/>
+    <File fileId="10" filename="Textures/DieselProduklion_diffuse.png"/>
+    <File fileId="11" filename="Textures/DieselProduklion_normal.dds"/>
+    <File fileId="12" filename="Textures/DieselProduklion_specular.png"/>
+    <File fileId="66" filename="Textures/DieselProduktion Logo.dds"/>
+    <File fileId="2" filename="Textures/DieselProduktion2_normal.dds"/>
+    <File fileId="1" filename="Textures/DieselProduktion_diffuse.dds"/>
+    <File fileId="3" filename="Textures/DieselProduktion_specular.dds"/>
+    <File fileId="74" filename="Textures/flafDecal3_diffuse.dds"/>
+    <File fileId="84" filename="Textures/hedge_diffuse.dds"/>
+    <File fileId="86" filename="Textures/hedge_fmask.dds"/>
+    <File fileId="85" filename="Textures/hedge_normal.dds"/>
+    <File fileId="5" filename="Textures/mask.dds"/>
+    <File fileId="88" filename="Textures/raffenerie_logo4.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="advertisingFlagAxleDecal_mat" materialId="5" customShaderId="77">
+      <Texture fileId="74"/>
+      <Normalmap fileId="75"/>
+      <Glossmap fileId="76"/>
+      <CustomParameter name="displacementSpeedFrequency" value="0.1 5 4 1"/>
+    </Material>
+    <Material name="advertisingFlagSet_mat" materialId="6">
+      <Texture fileId="71"/>
+      <Normalmap fileId="72"/>
+      <Glossmap fileId="73"/>
+    </Material>
+    <Material name="col_mat" materialId="7" diffuseColor="0.8 0.8 0.8 1" specularColor="0.494118 1 0">
+    </Material>
+    <Material name="decal_mat" materialId="8">
+      <Texture fileId="13"/>
+      <Normalmap fileId="14"/>
+      <Glossmap fileId="15"/>
+    </Material>
+    <Material name="Decal_mat" materialId="9" specularColor="0.494118 1 0">
+      <Texture fileId="88"/>
+    </Material>
+    <Material name="Decal_mat" materialId="10" specularColor="0.501961 1 0">
+      <Texture fileId="88"/>
+    </Material>
+    <Material name="Default OBJ" materialId="11" customShaderId="4">
+      <Texture fileId="10"/>
+      <Normalmap fileId="11"/>
+      <Glossmap fileId="12"/>
+      <Custommap name="mMaskMap" fileId="5"/>
+    </Material>
+    <Material name="DieselProduktion_mat" materialId="12" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="mMaskMap" fileId="5"/>
+    </Material>
+    <Material name="doorFakeSet_mat" materialId="13" customShaderId="39">
+      <Texture fileId="36"/>
+      <Normalmap fileId="37"/>
+      <Glossmap fileId="38"/>
+    </Material>
+    <Material name="electricityBoxes_mat" materialId="14" customShaderId="39">
+      <Texture fileId="59"/>
+      <Normalmap fileId="60"/>
+      <Glossmap fileId="61"/>
+    </Material>
+    <Material name="electricityBoxesDecals_mat" materialId="15">
+      <Texture fileId="62"/>
+      <Normalmap fileId="27"/>
+    </Material>
+    <Material name="ElectroBox_mat" materialId="16">
+      <Texture fileId="78"/>
+      <Normalmap fileId="79"/>
+      <Glossmap fileId="80"/>
+    </Material>
+    <Material name="ERDE_MAT" materialId="17">
+      <Texture fileId="18"/>
+      <Normalmap fileId="19"/>
+      <Glossmap fileId="20"/>
+    </Material>
+    <Material name="groundDivider05_mat" materialId="18" customShaderId="39">
+      <Texture fileId="81"/>
+      <Normalmap fileId="82"/>
+      <Glossmap fileId="83"/>
+    </Material>
+    <Material name="hedge_mat" materialId="19" customShaderId="39" customShaderVariation="wind_vertexOffset">
+      <Texture fileId="84"/>
+      <Normalmap fileId="85"/>
+      <Glossmap fileId="86"/>
+    </Material>
+    <Material name="imetosIMT300_mat" materialId="20">
+      <Texture fileId="23"/>
+      <Normalmap fileId="24"/>
+      <Glossmap fileId="25"/>
+    </Material>
+    <Material name="imetosIMT300Decals_mat" materialId="21" alphaBlending="true" customShaderId="29">
+      <Texture fileId="26"/>
+      <Normalmap fileId="27"/>
+      <Glossmap fileId="28"/>
+    </Material>
+    <Material name="industrialBuildingAttachments_mat" materialId="22" customShaderId="39">
+      <Texture fileId="54"/>
+      <Normalmap fileId="55"/>
+      <Glossmap fileId="56"/>
+    </Material>
+    <Material name="industrialBuildingAttachments_mat3" materialId="23" customShaderId="57">
+      <Texture fileId="54"/>
+      <Normalmap fileId="55"/>
+      <Glossmap fileId="56"/>
+      <Custommap name="mArray" fileId="58"/>
+    </Material>
+    <Material name="industrialBuildingAttachments_mat8" materialId="24" diffuseColor="0.619608 0.560784 0.482353 1" customShaderId="52">
+      <Normalmap fileId="55"/>
+      <Glossmap fileId="56"/>
+      <CustomParameter name="lightControl" value="2"/>
+    </Material>
+    <Material name="industrialProps_mat" materialId="25" customShaderId="39">
+      <Texture fileId="46"/>
+      <Normalmap fileId="47"/>
+      <Glossmap fileId="48"/>
+    </Material>
+    <Material name="industrialPropsPipes_mat" materialId="26" customShaderId="39">
+      <Texture fileId="49"/>
+      <Normalmap fileId="50"/>
+      <Glossmap fileId="51"/>
+    </Material>
+    <Material name="lambert1" materialId="27" diffuseColor="0.494118 0.494118 0.494118 1">
+    </Material>
+    <Material name="lambert1" materialId="28" diffuseColor="0.501961 0.501961 0.501961 1">
+    </Material>
+    <Material name="potatoProcessingPlantDetails_02_mat" materialId="29" customShaderId="52">
+      <Texture fileId="43"/>
+      <Normalmap fileId="44"/>
+      <Glossmap fileId="45"/>
+      <CustomParameter name="lightControl" value="2"/>
+    </Material>
+    <Material name="potatoProcessingPlantDetails_mat" materialId="30" customShaderId="39">
+      <Texture fileId="43"/>
+      <Normalmap fileId="44"/>
+      <Glossmap fileId="45"/>
+    </Material>
+    <Material name="roofVents_mat" materialId="31" customShaderId="39">
+      <Texture fileId="40"/>
+      <Normalmap fileId="41"/>
+      <Glossmap fileId="42"/>
+    </Material>
+    <Material name="shopFrontAdSet_mat" materialId="32" customShaderId="39">
+      <Texture fileId="63"/>
+      <Normalmap fileId="64"/>
+      <Glossmap fileId="65"/>
+    </Material>
+    <Material name="standardSurface1" materialId="33" diffuseColor="0.4 0.4 0.4 1">
+    </Material>
+    <Material name="UnnamedMaterial" materialId="34">
+      <Texture fileId="66"/>
+    </Material>
+    <Material name="UnnamedMaterial" materialId="35" diffuseColor="1 1 1 1">
+    </Material>
+    <Material name="windowsGlass_mat" materialId="36" alphaBlending="true">
+      <Texture fileId="68"/>
+      <Normalmap fileId="69"/>
+      <Glossmap fileId="70"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="DieselProduktion.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="DieselProduktion" nodeId="96">
+      <TransformGroup name="Building" nodeId="97">
+        <Shape name="Building" shapeId="1" clipDistance="450" nodeId="98" castsShadows="true" receiveShadows="true" materialIds="12"/>
+        <Shape name="Silo" shapeId="2" clipDistance="450" nodeId="99" castsShadows="true" receiveShadows="true" materialIds="11"/>
+        <Shape name="Cube.002" translation="2.00431 1.77974 -6.27516" shapeId="3" clipDistance="450" nodeId="100" castsShadows="true" receiveShadows="true" materialIds="8"/>
+        <Shape name="col" shapeId="4" static="true" clipDistance="450" nodeId="101" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="7"/>
+        <Shape name="Plane.002" translation="7.47365 0.00196943 2.64912" shapeId="5" clipDistance="450" nodeId="102" castsShadows="true" receiveShadows="true" materialIds="17"/>
+        <Shape name="colBuilding" translation="7.13883 0.0382924 -9.92246" shapeId="6" static="true" collisionFilterGroup="0x103c" collisionFilterMask="0xfffffbff" clipDistance="450" nodeId="103" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+      </TransformGroup>
+      <TransformGroup name="levelAreas" nodeId="104">
+        <TransformGroup name="levelAreas1Start" translation="14.1047 0 18.4899" nodeId="105">
+          <TransformGroup name="levelAreas1Width" translation="0 0 -35.4531" nodeId="106"/>
+          <TransformGroup name="levelAreas1Height" translation="-14.8708 0 1.15271" nodeId="107"/>
+        </TransformGroup>
+        <TransformGroup name="clearAreas1Start" translation="14.1047 0 17.9861" nodeId="108">
+          <TransformGroup name="clearAreas1Width" translation="0 0 -35.1028" nodeId="109"/>
+          <TransformGroup name="clearAreas1Height" translation="-14.8708 0 1.15271" nodeId="110"/>
+        </TransformGroup>
+        <TransformGroup name="indoorAreas1Start" translation="5.96989 0 15.222" nodeId="111">
+          <TransformGroup name="indoorAreas1Width" translation="0 0 -7.21096" nodeId="112"/>
+          <TransformGroup name="indoorAreas1Height" translation="-2.79728 0.0589813 0.0402164" nodeId="113"/>
+        </TransformGroup>
+        <TransformGroup name="testAreaStart01" translation="-0.373813 -5.36442e-07 -9.33871" nodeId="114">
+          <TransformGroup name="testAreaEnd01" translation="12.4663 5.78806 24.8214" nodeId="115"/>
+        </TransformGroup>
+        <TransformGroup name="tipOcclusionUpdateAreaStart01" translation="-0.22552 -7.7486e-07 -9.93977" nodeId="116">
+          <TransformGroup name="tipOcclusionUpdateAreaEnd01" translation="13.4248 3.99351e-06 27.4817" nodeId="117"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="productionPoint" nodeId="118">
+        <Shape name="infoTrigger" translation="6.50505 0.641841 2.38413" rotation="-180 90 -180" scale="1.09593 1 0.272878" shapeId="7" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" clipDistance="350" nodeId="119" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="35"/>
+        <Shape name="playerTrigger" translation="0.849054 1.9861 -1.98405" rotation="-180 -90 -180" shapeId="8" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" clipDistance="350" nodeId="120" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="35"/>
+        <TransformGroup name="playerTriggerMarker" translation="1.2334 0.386968 -2.61683" rotation="-180 -89.4016 180" nodeId="121"/>
+        <TransformGroup name="teleportNode" translation="-1.80348 2.33653e-06 0" rotation="1.18045e-10 -90 -1.73029e-05" nodeId="122"/>
+        <TransformGroup name="unloadTriggerMarker" translation="10.9964 -0.3 -4.46314" rotation="-180 -89.4016 180" nodeId="123"/>
+        <TransformGroup name="loadTriggerMarker" translation="10.8434 -0.3 11.5592" rotation="-180 -89.4016 180" nodeId="124"/>
+      </TransformGroup>
+      <TransformGroup name="unloading" nodeId="125">
+        <Shape name="unloading" translation="11.1514 -0.041112 -4.30806" rotation="-0 90 0" scale="1.03983 1.14739 1.06777" shapeId="9" static="true" trigger="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" clipDistance="350" nodeId="126" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="35"/>
+        <TransformGroup name="gitter" translation="11.1022 0 -4.01308" rotation="-0 -90 0" nodeId="127"/>
+      </TransformGroup>
+      <TransformGroup name="loadingStation" translation="-0.01187 4.98041 12.2658" nodeId="128">
+        <TransformGroup name="loadingTriggers" translation="3.62162 -2.36536 -21.4547" nodeId="129">
+          <Shape name="loadingTrigger" translation="6.53239 -0.70816 21.022" shapeId="10" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x40000000" nodeId="130" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+          <TransformGroup name="aiLoadingNode" translation="5.60295 -3.98236 11.4426" rotation="0 -90 0" nodeId="131"/>
+          <TransformGroup name="dischargeNode" translation="7.04109 -2.61505 21.0109" nodeId="132"/>
+        </TransformGroup>
+        <Shape name="aiLoadingSpline" translation="11.1885 -4.72358 -8.26779" rotation="180 -90 180" scale="2.32921 1 1" shapeId="11" visibility="false" nodeId="133" castsShadows="false" receiveShadows="false"/>
+      </TransformGroup>
+      <TransformGroup name="deco" nodeId="135">
+        <TransformGroup name="plants" nodeId="136"/>
+        <Shape name="imetosIMT300" translation="5.22583 4.86552 -5.45273" shapeId="12" clipDistance="300" nodeId="137" castsShadows="true" receiveShadows="true" materialIds="20">
+          <Shape name="decal" translation="-0.136542 0.41512 0.068645" shapeId="13" clipDistance="15" nodeId="138" castsShadows="true" receiveShadows="true" decalLayer="1" materialIds="21"/>
+        </Shape>
+        <TransformGroup name="doorFakeSingleB" lockedgroup="true" translation="2.06396 0.955745 -2.60579" rotation="4.67507e-09 -90 0" clipDistance="70" nodeId="139">
+          <Shape name="LOD0" shapeId="14" nodeId="140" castsShadows="true" receiveShadows="true" materialIds="13"/>
+          <Shape name="col" shapeId="15" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" nodeId="141" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+        </TransformGroup>
+        <Shape name="fireExit" lockedgroup="true" translation="4.67106 3.7254 -7.12607" shapeId="16" clipDistance="110" nodeId="142" castsShadows="true" receiveShadows="true" materialIds="31">
+          <Shape name="collision" shapeId="17" static="true" collisionFilterMask="0xfffffbff" nodeId="143" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+        </Shape>
+        <Shape name="fireExit" lockedgroup="true" translation="4.67106 3.7254 -1.44909" shapeId="16" clipDistance="110" nodeId="144" castsShadows="true" receiveShadows="true" materialIds="31">
+          <Shape name="collision" shapeId="17" static="true" collisionFilterMask="0xfffffbff" nodeId="145" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+        </Shape>
+        <Shape name="diffuser01" lockedgroup="true" translation="3.02832 3.75888 -8.84381" shapeId="18" clipDistance="75" nodeId="146" castsShadows="true" receiveShadows="true" materialIds="31">
+          <Shape name="collision" shapeId="19" static="true" collisionFilterMask="0xfffffbff" nodeId="147" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+        </Shape>
+        <Shape name="diffuser01" lockedgroup="true" translation="6.11884 3.75888 -8.84381" shapeId="18" clipDistance="75" nodeId="148" castsShadows="true" receiveShadows="true" materialIds="31">
+          <Shape name="collision" shapeId="19" static="true" collisionFilterMask="0xfffffbff" nodeId="149" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+        </Shape>
+        <Shape name="ventPipe" lockedgroup="true" translation="4.20479 3.45663 -3.19368" shapeId="20" clipDistance="175" nodeId="150" castsShadows="true" receiveShadows="true" materialIds="31">
+          <Shape name="collision" shapeId="21" static="true" collisionFilterMask="0xfffffbff" nodeId="151" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+        </Shape>
+        <Shape name="ventPipe" lockedgroup="true" translation="5.45913 3.45663 -3.19368" shapeId="20" clipDistance="175" nodeId="152" castsShadows="true" receiveShadows="true" materialIds="31">
+          <Shape name="collision" shapeId="21" static="true" collisionFilterMask="0xfffffbff" nodeId="153" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+        </Shape>
+        <TransformGroup name="container19" lockedgroup="true" translation="7.24362 3.71391 -4.0118" rotation="-3.09632e-05 90 0" scale="0.3 0.3 0.3" nodeId="154">
+          <TransformGroup name="visual_lod" lodDistance="0 40" lodBlending="false" clipDistance="120" nodeId="155">
+            <Shape name="LOD0" rotation="0 -90 0" shapeId="22" nodeId="156" castsShadows="true" receiveShadows="true" materialIds="30,25,26"/>
+            <Shape name="LOD1" rotation="0 -90 0" shapeId="23" nodeId="157" castsShadows="true" receiveShadows="true" materialIds="30,25,26"/>
+          </TransformGroup>
+          <TransformGroup name="lights" translation="-2.05975 0.812027 0.37926" static="true" collisionFilterMask="0xfffffbff" nodeId="158" weatherRequiredMask="0x40" renderInvisible="true">
+            <Shape name="selfIllum" translation="-0.020593 -1.31062 -0.405703" shapeId="24" clipDistance="300" nodeId="159" castsShadows="true" receiveShadows="true" materialIds="29"/>
+            <Light name="spotLight" translation="-0.306028 -0.008312 -0.165812" rotation="-144.712 0 0" nodeId="160" type="spot" color="0.7 0.657784 0.5432" emitDiffuse="true" emitSpecular="true" range="10" coneAngle="164.712" dropOff="4"/>
+            <Shape name="selfIllum1" translation="6.11935 -1.31062 -0.405703" shapeId="25" clipDistance="300" nodeId="161" castsShadows="true" receiveShadows="true" materialIds="29"/>
+            <Light name="spotLight1" translation="5.83391 -0.008312 -0.165812" rotation="-144.712 0 0" nodeId="162" type="spot" color="0.7 0.657784 0.5432" emitDiffuse="true" emitSpecular="true" range="10" coneAngle="164.712" dropOff="4"/>
+          </TransformGroup>
+          <Shape name="collision" shapeId="26" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" nodeId="163" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="33"/>
+        </TransformGroup>
+        <TransformGroup name="ac_square" lockedgroup="true" translation="6.63109 3.55423 -9.92649" rotation="180 -5.00896e-06 -180" scale="0.377672 0.377672 0.377672" clipDistance="80" nodeId="164">
+          <TransformGroup name="visual_lod" lodDistance="0 8" nodeId="165">
+            <Shape name="LOD0" shapeId="27" clipDistance="60" nodeId="166" castsShadows="true" receiveShadows="true" materialIds="22">
+              <Shape name="flaps" shapeId="28" clipDistance="40" nodeId="167" castsShadows="true" receiveShadows="true" materialIds="23"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="29" nodeId="168" castsShadows="true" receiveShadows="true" materialIds="22"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="ac_square" lockedgroup="true" translation="2.74202 3.55423 -9.92649" rotation="180 -5.00896e-06 -180" scale="0.377672 0.377672 0.377672" clipDistance="80" nodeId="169">
+          <TransformGroup name="visual_lod" lodDistance="0 8" nodeId="170">
+            <Shape name="LOD0" shapeId="27" clipDistance="60" nodeId="171" castsShadows="true" receiveShadows="true" materialIds="22">
+              <Shape name="flaps" shapeId="28" clipDistance="40" nodeId="172" castsShadows="true" receiveShadows="true" materialIds="23"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="29" nodeId="173" castsShadows="true" receiveShadows="true" materialIds="22"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="electricityBox10" lockedgroup="true" translation="3.5824 3.57159 0.9625" rotation="-3.09575e-05 90 0" scale="0.996374 1 1" clipDistance="120" nodeId="174">
+          <TransformGroup name="visual_lod" lodDistance="0 15" nodeId="175">
+            <Shape name="LOD0" translation="0 0 -0.007852" shapeId="30" nodeId="176" castsShadows="true" receiveShadows="true" materialIds="14"/>
+            <Shape name="LOD1" shapeId="31" nodeId="177" castsShadows="true" receiveShadows="true" materialIds="14"/>
+          </TransformGroup>
+          <Shape name="col" shapeId="32" static="true" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="178" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+          <Shape name="decal" translation="-0.379977 0.875926 0.164691" shapeId="33" clipDistance="30" nodeId="179" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="15"/>
+        </TransformGroup>
+        <TransformGroup name="adCoveredBig" lockedgroup="true" translation="2.15534 2.87925 -7.40302" rotation="1.73028e-05 -90 0" scale="0.455614 0.455614 0.455614" clipDistance="150" nodeId="180">
+          <Shape name="LOD0" shapeId="34" nodeId="181" castsShadows="true" receiveShadows="true" materialIds="32"/>
+          <Shape name="col" shapeId="35" static="true" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="182" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+          <Shape name="plane" translation="-0.00455989 1.12744 0.472251" rotation="90 -2.36783e-05 4.33165e-12" scale="5.63635 0.96731 1.18901" shapeId="36" nodeId="183" castsShadows="false" receiveShadows="false" distanceBlending="false" materialIds="34"/>
+        </TransformGroup>
+        <Shape name="airVentThin" lockedgroup="true" translation="7.18823 1.8553 -9.24908" rotation="8.56047e-05 90 0" scale="1 1.13308 1" shapeId="37" clipDistance="150" nodeId="184" castsShadows="true" receiveShadows="true" materialIds="31">
+          <Shape name="collision" shapeId="38" static="true" collisionFilterMask="0xfffffbff" nodeId="185" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+        </Shape>
+        <Shape name="airVentThin" lockedgroup="true" translation="7.18823 1.8553 0.582525" rotation="8.56047e-05 90 0" scale="1 1.13308 1" shapeId="37" clipDistance="150" nodeId="186" castsShadows="true" receiveShadows="true" materialIds="31">
+          <Shape name="collision" shapeId="38" static="true" collisionFilterMask="0xfffffbff" nodeId="187" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+        </Shape>
+        <Shape name="lamp" lockedgroup="true" translation="2.00088 3.61764 -9.72549" rotation="-180 0 180" scale="0.6 0.6 0.6" shapeId="39" clipDistance="150" nodeId="188" castsShadows="true" receiveShadows="true" materialIds="22">
+          <Shape name="selfIllum" translation="1.68659 0.875199 0" shapeId="40" clipDistance="40" nodeId="189" castsShadows="true" receiveShadows="true" materialIds="24" weatherRequiredMask="0x40"/>
+          <TransformGroup name="illum" clipDistance="100" nodeId="190" weatherRequiredMask="0x40">
+            <Light name="spotLight1" translation="1.6859 0.848389 0" rotation="-90 0 0" clipDistance="100" nodeId="191" type="spot" color="2 1.57101 1.5" emitDiffuse="true" emitSpecular="true" range="14" coneAngle="120" dropOff="4" weatherRequiredMask="0x40"/>
+          </TransformGroup>
+          <Shape name="lampInterior" translation="1.68659 0.875199 0" shapeId="41" clipDistance="75" nodeId="192" castsShadows="true" receiveShadows="true" materialIds="22" weatherRequiredMask="0x40" renderInvisible="true"/>
+          <Shape name="collision" shapeId="42" static="true" collisionFilterMask="0xfffffbff" nodeId="193" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+          <Shape name="glass" shapeId="43" nodeId="194" castsShadows="true" receiveShadows="true" materialIds="36"/>
+        </Shape>
+        <Shape name="lamp" lockedgroup="true" translation="2.00088 3.61764 -5.22552" rotation="-180 0 180" scale="0.6 0.6 0.6" shapeId="39" clipDistance="150" nodeId="195" castsShadows="true" receiveShadows="true" materialIds="22">
+          <Shape name="selfIllum" translation="1.68659 0.875199 0" shapeId="40" clipDistance="40" nodeId="196" castsShadows="true" receiveShadows="true" materialIds="24" weatherRequiredMask="0x40"/>
+          <TransformGroup name="illum" clipDistance="100" nodeId="197" weatherRequiredMask="0x40">
+            <Light name="spotLight1" translation="1.6859 0.848389 0" rotation="-90 0 0" clipDistance="100" nodeId="198" type="spot" color="2 1.57101 1.5" emitDiffuse="true" emitSpecular="true" range="14" coneAngle="120" dropOff="4" weatherRequiredMask="0x40"/>
+          </TransformGroup>
+          <Shape name="lampInterior" translation="1.68659 0.875199 0" shapeId="41" clipDistance="75" nodeId="199" castsShadows="true" receiveShadows="true" materialIds="22" weatherRequiredMask="0x40" renderInvisible="true"/>
+          <Shape name="collision" shapeId="42" static="true" collisionFilterMask="0xfffffbff" nodeId="200" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+          <Shape name="glass" shapeId="43" nodeId="201" castsShadows="true" receiveShadows="true" materialIds="36"/>
+        </Shape>
+        <Shape name="lamp" lockedgroup="true" translation="2.00088 3.61764 3.4469" rotation="-180 0 180" scale="0.6 0.6 0.6" shapeId="39" clipDistance="150" nodeId="202" castsShadows="true" receiveShadows="true" materialIds="22">
+          <Shape name="selfIllum" translation="1.68659 0.875199 0" shapeId="40" clipDistance="40" nodeId="203" castsShadows="true" receiveShadows="true" materialIds="24" weatherRequiredMask="0x40"/>
+          <TransformGroup name="illum" clipDistance="100" nodeId="204" weatherRequiredMask="0x40">
+            <Light name="spotLight1" translation="1.6859 0.848389 0" rotation="-90 0 0" clipDistance="100" nodeId="205" type="spot" color="2 1.57101 1.5" emitDiffuse="true" emitSpecular="true" range="14" coneAngle="120" dropOff="4" weatherRequiredMask="0x40"/>
+          </TransformGroup>
+          <Shape name="lampInterior" translation="1.68659 0.875199 0" shapeId="41" clipDistance="75" nodeId="206" castsShadows="true" receiveShadows="true" materialIds="22" weatherRequiredMask="0x40" renderInvisible="true"/>
+          <Shape name="collision" shapeId="42" static="true" collisionFilterMask="0xfffffbff" nodeId="207" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+          <Shape name="glass" shapeId="43" nodeId="208" castsShadows="true" receiveShadows="true" materialIds="36"/>
+        </Shape>
+        <Shape name="lamp" lockedgroup="true" translation="2.27794 3.61764 -9.92832" rotation="-6.63504e-06 90 -2.01937e-05" scale="0.6 0.6 0.6" shapeId="39" clipDistance="150" nodeId="209" castsShadows="true" receiveShadows="true" materialIds="22">
+          <Shape name="selfIllum" translation="1.68659 0.875199 0" shapeId="40" clipDistance="40" nodeId="210" castsShadows="true" receiveShadows="true" materialIds="24" weatherRequiredMask="0x40"/>
+          <TransformGroup name="illum" clipDistance="100" nodeId="211" weatherRequiredMask="0x40">
+            <Light name="spotLight1" translation="1.6859 0.848389 0" rotation="-90 0 0" clipDistance="100" nodeId="212" type="spot" color="2 1.57101 1.5" emitDiffuse="true" emitSpecular="true" range="14" coneAngle="120" dropOff="4" weatherRequiredMask="0x40"/>
+          </TransformGroup>
+          <Shape name="lampInterior" translation="1.68659 0.875199 0" shapeId="41" clipDistance="75" nodeId="213" castsShadows="true" receiveShadows="true" materialIds="22" weatherRequiredMask="0x40" renderInvisible="true"/>
+          <Shape name="collision" shapeId="42" static="true" collisionFilterMask="0xfffffbff" nodeId="214" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+          <Shape name="glass" shapeId="43" nodeId="215" castsShadows="true" receiveShadows="true" materialIds="36"/>
+        </Shape>
+        <Shape name="lamp" lockedgroup="true" translation="6.9946 3.61764 -9.92832" rotation="-6.63504e-06 90 -2.01937e-05" scale="0.6 0.6 0.6" shapeId="39" clipDistance="150" nodeId="216" castsShadows="true" receiveShadows="true" materialIds="22">
+          <Shape name="selfIllum" translation="1.68659 0.875199 0" shapeId="40" clipDistance="40" nodeId="217" castsShadows="true" receiveShadows="true" materialIds="24" weatherRequiredMask="0x40"/>
+          <TransformGroup name="illum" clipDistance="100" nodeId="218" weatherRequiredMask="0x40">
+            <Light name="spotLight1" translation="1.6859 0.848389 0" rotation="-90 0 0" clipDistance="100" nodeId="219" type="spot" color="2 1.57101 1.5" emitDiffuse="true" emitSpecular="true" range="14" coneAngle="120" dropOff="4" weatherRequiredMask="0x40"/>
+          </TransformGroup>
+          <Shape name="lampInterior" translation="1.68659 0.875199 0" shapeId="41" clipDistance="75" nodeId="220" castsShadows="true" receiveShadows="true" materialIds="22" weatherRequiredMask="0x40" renderInvisible="true"/>
+          <Shape name="collision" shapeId="42" static="true" collisionFilterMask="0xfffffbff" nodeId="221" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+          <Shape name="glass" shapeId="43" nodeId="222" castsShadows="true" receiveShadows="true" materialIds="36"/>
+        </Shape>
+        <Shape name="lamp" lockedgroup="true" translation="7.2456 3.61764 -9.73773" rotation="2.25556e-12 0 -1.35587e-05" scale="0.6 0.6 0.6" shapeId="39" clipDistance="150" nodeId="223" castsShadows="true" receiveShadows="true" materialIds="22">
+          <Shape name="selfIllum" translation="1.68659 0.875199 0" shapeId="40" clipDistance="40" nodeId="224" castsShadows="true" receiveShadows="true" materialIds="24" weatherRequiredMask="0x40"/>
+          <TransformGroup name="illum" clipDistance="100" nodeId="225" weatherRequiredMask="0x40">
+            <Light name="spotLight1" translation="1.6859 0.848389 0" rotation="-90 0 0" clipDistance="100" nodeId="226" type="spot" color="2 1.57101 1.5" emitDiffuse="true" emitSpecular="true" range="14" coneAngle="120" dropOff="4" weatherRequiredMask="0x40"/>
+          </TransformGroup>
+          <Shape name="lampInterior" translation="1.68659 0.875199 0" shapeId="41" clipDistance="75" nodeId="227" castsShadows="true" receiveShadows="true" materialIds="22" weatherRequiredMask="0x40" renderInvisible="true"/>
+          <Shape name="collision" shapeId="42" static="true" collisionFilterMask="0xfffffbff" nodeId="228" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+          <Shape name="glass" shapeId="43" nodeId="229" castsShadows="true" receiveShadows="true" materialIds="36"/>
+        </Shape>
+        <Shape name="lamp" lockedgroup="true" translation="7.2456 3.61764 3.34296" rotation="2.25556e-12 0 -1.35587e-05" scale="0.6 0.6 0.6" shapeId="39" clipDistance="150" nodeId="230" castsShadows="true" receiveShadows="true" materialIds="22">
+          <Shape name="selfIllum" translation="1.68659 0.875199 0" shapeId="40" clipDistance="40" nodeId="231" castsShadows="true" receiveShadows="true" materialIds="24" weatherRequiredMask="0x40"/>
+          <TransformGroup name="illum" clipDistance="100" nodeId="232" weatherRequiredMask="0x40">
+            <Light name="spotLight1" translation="1.6859 0.848389 0" rotation="-90 0 0" clipDistance="100" nodeId="233" type="spot" color="2 1.57101 1.5" emitDiffuse="true" emitSpecular="true" range="14" coneAngle="120" dropOff="4" weatherRequiredMask="0x40"/>
+          </TransformGroup>
+          <Shape name="lampInterior" translation="1.68659 0.875199 0" shapeId="41" clipDistance="75" nodeId="234" castsShadows="true" receiveShadows="true" materialIds="22" weatherRequiredMask="0x40" renderInvisible="true"/>
+          <Shape name="collision" shapeId="42" static="true" collisionFilterMask="0xfffffbff" nodeId="235" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+          <Shape name="glass" shapeId="43" nodeId="236" castsShadows="true" receiveShadows="true" materialIds="36"/>
+        </Shape>
+        <Shape name="advertisingFlagAxle" lockedgroup="true" translation="1.48971 -0.113084 16.9798" rotation="-2.73198e-05 -90 0" shapeId="44" static="true" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="237" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28">
+          <Shape name="advertisingFlag01Vis" shapeId="45" clipDistance="200" nodeId="238" castsShadows="true" receiveShadows="true" materialIds="6">
+            <Shape name="flag" shapeId="46" clipDistance="200" nodeId="239" castsShadows="true" receiveShadows="true" materialIds="5"/>
+          </Shape>
+        </Shape>
+        <Shape name="electro" translation="5.34715 -0.128855 -0.989801" rotation="90 90 0" scale="0.980392 0.980392 0.980392" shapeId="47" clipDistance="150" nodeId="240" castsShadows="true" receiveShadows="true" materialIds="16"/>
+        <TransformGroup name="groundDivider05" translation="-96.9675 0 32.6117" static="true" clipDistance="60" nodeId="241">
+          <Shape name="groundDivider05_8m" translation="105.546 0.00100224 -36.2501" rotation="0 90 0" shapeId="48" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="242" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_2m" translation="105.555 0.0256487 -24.2374" rotation="-180 -90 -180" shapeId="49" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="243" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_4m" translation="101.942 0.0307326 -26.7472" rotation="2.89548e-12 0 -6.62827e-13" shapeId="50" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="244" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_corner" translation="105.558 0.0295429 -42.2342" rotation="180 0 180" shapeId="51" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="245" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_corner" translation="105.558 0.0295429 -31.7427" rotation="4.36884e-06 90 4.33573e-06" shapeId="51" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="246" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_corner" translation="105.558 0.0295429 -21.7453" rotation="4.36884e-06 90 4.33573e-06" shapeId="51" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="247" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_corner" translation="105.558 0.0295405 -26.7459" rotation="180 0 180" shapeId="51" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="248" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_corner" translation="105.558 0.0295429 -15.1137" rotation="4.36884e-06 90 4.33573e-06" shapeId="51" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="249" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_corner" translation="105.558 0.0295395 -20.0936" rotation="180 0 180" shapeId="51" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="250" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_2m" translation="105.555 0.0256487 -17.5502" rotation="-180 -90 -180" shapeId="49" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="251" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_8m" translation="98.1799 0.0315828 -20.7576" rotation="0 90 0" shapeId="48" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="252" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_corner" translation="98.1864 0.0295429 -15.1137" rotation="-1.42519e-12 0 -3.31067e-08" shapeId="51" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="253" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_corner" translation="98.1844 0.0295428 -26.7471" rotation="2.21795e-10 -90 -1.72986e-05" shapeId="51" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="254" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_4m" translation="101.942 0.0307326 -15.1115" rotation="2.89548e-12 0 -6.62827e-13" shapeId="50" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="255" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_corner" translation="103.033 0.0289114 -20.0936" rotation="180 -90 -180" shapeId="51" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="256" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_corner" translation="103.033 0.0263956 -17.2387" rotation="180 90 180" shapeId="51" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="257" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_corner" translation="100.038 0.0269194 -17.2387" rotation="-3.39841e-11 0 -5.66359e-13" shapeId="51" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="258" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_corner" translation="100.038 0.0269194 -24.6743" rotation="-180 -90 -180" shapeId="51" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="259" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_corner" translation="102.886 0.0286973 -24.6743" rotation="-180 0 -180" shapeId="51" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="260" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_corner" translation="102.886 0.0253883 -21.7443" rotation="4.69933e-17 0 3.09514e-05" shapeId="51" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="261" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_2m" translation="100.037 0.025647 -21.9537" rotation="-180 -90 -180" shapeId="49" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="262" castsShadows="true" receiveShadows="true" materialIds="18"/>
+          <Shape name="groundDivider05_2m" translation="100.037 0.025647 -19.9849" rotation="-180 -90 -180" shapeId="49" static="true" collisionFilterMask="0xfffffbff" clipDistance="60" nodeId="263" castsShadows="true" receiveShadows="true" materialIds="18"/>
+        </TransformGroup>
+        <TransformGroup name="hecke" nodeId="264">
+          <TransformGroup name="visuals" translation="2.03452 0 6.52318" lodDistance="0 45" nodeId="265">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="266" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="267" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="268" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="2.05684 0 8" lodDistance="0 45" nodeId="269">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="270" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="271" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="272" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="2.09543 0 10" lodDistance="0 45" nodeId="273">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="274" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="275" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="276" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="2.12132 0 12" lodDistance="0 45" nodeId="277">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="278" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="279" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="280" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="2.10572 0 14" scale="1 1 1.26891" lodDistance="0 45" nodeId="281">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="282" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="283" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="284" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="2.37044 8.12366e-11 16.4093" rotation="-3.39637e-09 90 0" lodDistance="0 45" nodeId="285">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="286" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="287" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="288" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="4.34088 1.9804e-10 16.5048" rotation="-3.39637e-09 90 0" lodDistance="0 45" nodeId="289">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="290" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="291" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="292" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="5.8236 2.85933e-10 16.5082" rotation="-3.39637e-09 90 0" lodDistance="0 45" nodeId="293">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="294" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="295" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="296" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="5.31977 2.56067e-10 6.84861" rotation="-3.39637e-09 90 0" lodDistance="0 45" nodeId="297">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="298" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="299" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="300" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="2.31056 7.76871e-11 6.8153" rotation="-3.39637e-09 90 0" lodDistance="0 45" nodeId="301">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="302" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="303" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="304" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="3.76402 1.63846e-10 6.85525" rotation="-3.39637e-09 90 0" lodDistance="0 45" nodeId="305">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="306" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="307" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="308" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="7.47222 -3.18358e-07 16.2068" rotation="-180 0 180" lodDistance="0 45" nodeId="309">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="310" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="311" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="312" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="7.50513 -5.70389e-07 14.5706" rotation="-180 0 180" lodDistance="0 45" nodeId="313">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="314" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="315" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="316" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="7.52785 -1.1598e-06 10.6898" rotation="-180 0 180" lodDistance="0 45" nodeId="317">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="318" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="319" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="320" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="7.52331 -1.38194e-06 9.21413" rotation="-180 0 180" lodDistance="0 45" nodeId="321">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="322" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="323" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="324" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="7.58802 -1.48643e-06 8.58686" rotation="-180 0 180" lodDistance="0 45" nodeId="325">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="326" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="327" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="328" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="7.87268 -2.81868e-06 0.048442" rotation="-180 0 180" lodDistance="0 45" nodeId="329">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="330" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="331" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="332" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="7.87268 -3.09457e-06 -1.77871" rotation="-180 0 180" lodDistance="0 45" nodeId="333">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="334" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="335" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="336" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="7.87268 -3.37916e-06 -3.66347" rotation="-180 0 180" lodDistance="0 45" nodeId="337">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="338" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="339" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="340" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="7.87268 -3.57615e-06 -4.96807" rotation="-180 0 180" lodDistance="0 45" nodeId="341">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="342" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="343" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="344" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+          <TransformGroup name="visuals" translation="7.87268 -3.85263e-06 -6.7991" rotation="-180 0 180" lodDistance="0 45" nodeId="345">
+            <Shape name="LOD0" shapeId="52" clipDistance="300" nodeId="346" castsShadows="true" receiveShadows="true" materialIds="19">
+              <Shape name="col" translation="0 0.122094 0.00733185" shapeId="53" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="300" nodeId="347" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="27"/>
+            </Shape>
+            <Shape name="LOD1" shapeId="54" clipDistance="300" nodeId="348" castsShadows="true" receiveShadows="true" materialIds="19"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="electricityBox10" lockedgroup="true" translation="3.55445 -0.0381857 3.87712" rotation="2.71144e-12 0 3.09576e-05" scale="0.996374 1 1" clipDistance="120" nodeId="349">
+          <TransformGroup name="visual_lod" lodDistance="0 15" nodeId="350">
+            <Shape name="LOD0" translation="0 0 -0.007852" shapeId="30" nodeId="351" castsShadows="true" receiveShadows="true" materialIds="14"/>
+            <Shape name="LOD1" shapeId="31" nodeId="352" castsShadows="true" receiveShadows="true" materialIds="14"/>
+          </TransformGroup>
+          <Shape name="col" shapeId="32" static="true" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="353" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="28"/>
+          <Shape name="decal" translation="-0.379977 0.875926 0.164691" shapeId="33" clipDistance="30" nodeId="354" castsShadows="false" receiveShadows="true" decalLayer="1" materialIds="15"/>
+        </TransformGroup>
+        <Shape name="camera" lockedgroup="true" translation="7.24056 3.85789 3.05086" shapeId="55" clipDistance="60" nodeId="355" castsShadows="true" receiveShadows="true" materialIds="22">
+          <Shape name="cameraHead" translation="0.274078 0.028227 0" rotation="0 60.1772 0" shapeId="56" nodeId="356" castsShadows="true" receiveShadows="true" materialIds="22"/>
+        </Shape>
+        <Shape name="camera" lockedgroup="true" translation="7.24056 3.85789 -9.6104" shapeId="55" clipDistance="60" nodeId="357" castsShadows="true" receiveShadows="true" materialIds="22">
+          <Shape name="cameraHead" translation="0.274078 0.028227 0" rotation="0 -65.772 0" shapeId="56" nodeId="358" castsShadows="true" receiveShadows="true" materialIds="22"/>
+        </Shape>
+        <Shape name="camera" lockedgroup="true" translation="2.00478 3.78126 -9.55144" rotation="180 -0 180" shapeId="55" clipDistance="60" nodeId="359" castsShadows="true" receiveShadows="true" materialIds="22">
+          <Shape name="cameraHead" translation="0.274078 0.028227 0" rotation="0 80.9344 4.65078e-11" shapeId="56" nodeId="360" castsShadows="true" receiveShadows="true" materialIds="22"/>
+        </Shape>
+      </TransformGroup>
+      <TransformGroup name="decal" nodeId="361">
+        <Shape name="Silo.003" translation="-0.00647736 -0.433743 -0.948556" shapeId="57" clipDistance="300" nodeId="362" castsShadows="true" receiveShadows="true" materialIds="9"/>
+        <Shape name="Silo.002" translation="0 0.0097267 0" shapeId="58" clipDistance="450" nodeId="363" castsShadows="true" receiveShadows="true" materialIds="10"/>
+      </TransformGroup>
+      <TransformGroup name="lights" nodeId="364"/>
+      <TransformGroup name="teleportNode" nodeId="365"/>
+      <TransformGroup name="mapPosition" nodeId="366"/>
+    </TransformGroup>
+  </Scene>
+
+</i3D>
